@@ -1,6 +1,6 @@
 # License Status: An Energy Loss-Based Vehicular Injury Severity Model
 
-Generated: 2026-05-20 13:10:44 AEST
+Generated: 2026-05-20 13:31:26 AEST
 
 Recorded license/access note from the verified audit row: NHTSA public data; article under publisher terms
 
