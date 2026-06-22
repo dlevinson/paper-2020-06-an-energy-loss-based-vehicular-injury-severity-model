@@ -1,5 +1,9 @@
 # An Energy Loss-Based Vehicular Injury Severity Model
 
+## Contribution
+
+This paper introduces an injury-severity model grounded in the physical energy lost during two-vehicle collisions. Combining crash mechanics with NASS/CDS observations, it relates vehicle and impact conditions to occupant injury and offers a more interpretable bridge between collision dynamics and statistical safety prediction.
+
 This folder documents the available archival boundary for Ji and Levinson (2020), Accident Analysis and Prevention 146, 105730, DOI: https://doi.org/10.1016/j.aap.2020.105730.
 
 ## Decision
